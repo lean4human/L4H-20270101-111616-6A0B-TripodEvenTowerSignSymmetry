@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The numerator and branches have even exponents. The first odd tower factor makes the linear coefficients opposites.",
+      "clause": "even-tower-symmetry",
+      "conclusion": "Changing the tower sign negates exactly the odd-degree coefficients.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree and both independent side signs in the even-center family.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7af85d66d5c7fa7e9ac3621439e6ed0db8b66f577823c28154ecbe4e6a9c09cc",
+  "repository": "lean4human/L4H-20270101-111616-6A0B-TripodEvenTowerSignSymmetry",
+  "reviewer_operation": "site-review-1amtNDMeSzD0hydu0o1H64oiBYPA0fu4O9EJazd4tRQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree and both independent side signs in the even-center family. Changing the tower sign negates exactly the odd-degree coefficients. The numerator and branches have even exponents. The first odd tower factor makes the linear coefficients opposites. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "87558756dc50bd804840c314678c21ebdaa3380e17ef02b194378e77e8aae5d4",
+  "target_id": "proposition"
+}
