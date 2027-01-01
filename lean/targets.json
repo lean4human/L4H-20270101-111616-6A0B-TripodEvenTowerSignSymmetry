@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6dfa9f4b3f0d4d40d0a6d00f64a029affaeda4e096e3a0f89e11a6fdcf142317",
-      "source": {
-        "revision": "7b33270e12d30a8f7227526ed0ed94d6f94915b1",
-        "path": "README.md",
-        "sha256": "87558756dc50bd804840c314678c21ebdaa3380e17ef02b194378e77e8aae5d4",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 9, Theorem 3.4, tower-sign identity",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "For all $a,b\\in\\{1,-1\\}$, $E_{a,b,-1}(q)=E_{a,b,1}(-q)$.",
@@ -36,7 +23,44 @@
           "title": "偶中心级数的塔符号反转",
           "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The variable substitution preserves the even leading degrees and side factors and reverses the sign of each odd-tower power.",
+        "correspondence": {
+          "conclusion": "For all $a,b\\in\\{1,-1\\}$, $E_{a,b,-1}(q)=E_{a,b,1}(-q)$.",
+          "correspondence": "The variable substitution preserves the even leading degrees and side factors and reverses the sign of each odd-tower power.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-1amtNDMeSzD0hydu0o1H64oiBYPA0fu4O9EJazd4tRQ",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "For all $a,b\\in\\{1,-1\\}$, $E_{a,b,-1}(q)=E_{a,b,1}(-q)$."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "22bfb4073eceb878c270fdaab91717f73bf512f934e5b65ec37ec6465c1cfde9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7af85d66d5c7fa7e9ac3621439e6ed0db8b66f577823c28154ecbe4e6a9c09cc"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-7b33270e12d30a8f7227526ed0ed94d6f94915b1",
+        "reviewer": "site-review-1amtNDMeSzD0hydu0o1H64oiBYPA0fu4O9EJazd4tRQ",
+        "source_sha256": "87558756dc50bd804840c314678c21ebdaa3380e17ef02b194378e77e8aae5d4",
+        "target_digest": "6dfa9f4b3f0d4d40d0a6d00f64a029affaeda4e096e3a0f89e11a6fdcf142317"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, Theorem 3.4, tower-sign identity",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "7b33270e12d30a8f7227526ed0ed94d6f94915b1",
+        "sha256": "87558756dc50bd804840c314678c21ebdaa3380e17ef02b194378e77e8aae5d4"
+      },
+      "state": "ready",
+      "target_digest": "6dfa9f4b3f0d4d40d0a6d00f64a029affaeda4e096e3a0f89e11a6fdcf142317"
     }
   }
 }
